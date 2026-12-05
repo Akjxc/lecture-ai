@@ -7,7 +7,7 @@
 
 같은 11분 1초 발표 음원 또는 그 음원의 전사본으로 각 조건을 측정했습니다. CPU·iGPU 경로는 Whisper Small과 EXAONE 3.5 7.8B를 사용했습니다.
 
-NPU 전사에는 FastFlowLM이 지원하는 같은 Whisper 계열의 Large V3 Turbo를 선택했습니다. NPU 요약에는 당시 이 PC에 설치돼 바로 검증할 수 있었던 XDNA 2 지원 모델 중 EXAONE 7.8B와 파라미터 규모가 가장 가까운 Qwen3.5 9B를 선택했습니다. [AMD의 Unsloth NPU 지원 안내](https://newsroom.amd.com/news/amd-unsloth-bring-npu-support-agentic-ai-applications/)
+NPU 전사에는 FastFlowLM이 지원하는 같은 Whisper 계열의 Large V3 Turbo를 선택했습니다. NPU 요약에는 AMD XDNA2를 지원하는 Unsloth Desktop에서 접근 가능하면서, EXAONE 7.8B와 파라미터 규모가 비슷한 Qwen3.5 9B를 선택했습니다.
 
 ### 전사
 
@@ -32,12 +32,12 @@ Whisper Small의 시간은 모델과 음원을 미리 불러온 뒤, 최대 30�
 | Radeon 840M · Ollama Vulkan | EXAONE 3.5 7.8B · Q4_K_M | 4.77 GB | 5.0초 | 52.1초 | 57.1초 | 254 | 8.3토큰/초 |
 | XDNA 2 NPU · FastFlowLM | Qwen3.5 9B · Q4NX | 7.13 GB | 18.0초 | 38.9초 | 56.9초 | 370 | 10.9토큰/초 |
 
-CPU와 iGPU에는 같은 Ollama EXAONE 배포본을 사용했습니다. NPU는 양자화 방식이 다른 FastFlowLM의 Qwen 배포본을 사용했고, 표에는 이 PC에 설치된 텍스트 가중치 파일 크기를 적었습니다. 생성 속도는 각 런타임이 기록한 토큰 생성 시간을 기준으로 계산했습니다. [FastFlowLM의 Qwen3.5 NPU 배포본](https://huggingface.co/FastFlowLM/Qwen3.5-9B-NPU2)
+CPU와 iGPU에는 같은 Ollama EXAONE 배포본을 사용했습니다. NPU는 양자화 방식이 다른 FastFlowLM의 Qwen 배포본을 사용했고, 표에는 이 PC에 설치된 텍스트 가중치 파일 크기를 적었습니다. 생성 속도는 각 런타임이 기록한 토큰 생성 시간을 기준으로 계산했습니다.
 
 ### 측정 결과에서 확인한 점
 
 - **CPU/iGPU 전사**는 CPU(98.1초)가 iGPU(115.0초, KV 캐시 사용)보다 빨랐습니다. 같은 iGPU에서 KV 캐시를 사용하는 ONNX 모델은 캐시 없이 실행하는 ONNX 모델보다 전사 시간이 **305.0초(72.6%)** 짧았습니다(420.0초 → 115.0초). 토큰용 디코더 파일이 추가되면서 파일 합계는 1.13 GB에서 1.84 GB로 늘었음에도 불구하고, KV 캐시 적용 후 CPU와의 전사 시간 차이는 16.9초까지 줄었습니다.
-- **NPU 전사**에서는 약 8억 파라미터의 Whisper Large V3 Turbo가 97.6초로, 약 2.44억 파라미터의 Whisper Small을 CPU에서 실행한 시간과 비슷했습니다. 모델과 측정 구간은 표에 표시했습니다. [Whisper 모델 규모](https://github.com/openai/whisper#available-models-and-languages)
+- **NPU 전사**에서는 약 8억 파라미터의 Whisper Large V3 Turbo가 97.6초로, 약 2.44억 파라미터의 Whisper Small을 CPU에서 실행한 시간과 비슷했습니다.
 - **CPU/iGPU 요약**은 같은 모델과 입력에서 CPU의 전체 소요 시간에 비해 iGPU의 전체 소요 시간이 **90.1초에서 57.1초로 약 37% 줄었습니다.** 출력 길이도 255토큰과 254토큰으로 비슷했습니다.
 - **NPU 요약**에서는 Qwen3.5 9B가 56.9초로, 규모가 더 작은 EXAONE 7.8B의 iGPU 실행(57.1초)과 비슷했습니다. 다만 두 모델의 양자화 방식과 출력 토큰 수는 달랐습니다.
 
