@@ -1,0 +1,46 @@
+[0.00 ~ 21.28] 그리고 저와 다른 인터넷 기반의 서비스들은 사실 다들 유저수 유치에 대해서 고민이 많습니다. 그 유저수 유치가 곧 매출에 직결이 되고 그것이 곧 성장으로 이어지기 때문이니까요.
+[21.28 ~ 33.44] 스타트업 업계에서는 마케팅의 한 기법으로서 그로스 해킹이라는 것이 있는데,
+[33.44 ~ 47.72] 해외 같은 경우에는 에어비앤비, 드롭박스라든가, 국내에서는 배달의 민족 같은 곳이 그로스 해킹 기법을 사용했다고 알려져 있습니다.
+[47.72 ~ 64.04] 글로스 해킹에 대해서 설명을 드리자면 한국어 위키백과를 인용을 하자면 제품과 서비스를 성장시키기 위해 온라인 행동 데이터를 분석해서 이를 바탕으로 사용자 경험을 최적화하는 것이다 라고 되어 있습니다.
+[64.04 ~ 75.56] 그러니까 이게 데이터를 기반으로 하기 때문에 감각 그리고 직급에 의해서 의존하는 것이 아니다.
+[75.76 ~ 82.88] 실제적인 근거를 기반으로 하기 때문에 젊은 마케터들 사이에서는 이것이 각광을 받고 있다고 합니다.
+[83.58 ~ 89.44] 미국에서는 그로스 해킹이라는 말은 사실 잘 쓰지 않는다고 합니다.
+[89.44 ~ 110.50] 왜냐하면 그로스 해킹적인 사고방식은 사실 거기에서는 당연한 사고이기 때문에 딱히 그로스 해킹이라는 말을 언급을 하지는 않는데 한국에서는 비교적 덜 알려져 있어서 그로스 해킹이라는 말을 자주 쓰는 것 같습니다.
+[110.50 ~ 133.50] 여기에서 사용자 수 유치를 통해서 성장시켜 나가기 위해 지표분석 같은 거라든가 이런 거를 통해서 성장을 위한 생각을 잡아줄 수 있는 프레임워크라고 저는 보여집니다.
+[133.50 ~ 163.50] AARALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALLALL
+[163.50 ~ 171.00] 그 전 과정은 단기 별로 나눈 것을 바로 퍼널이라고 할 수 있을 것 같은데요.
+[171.00 ~ 186.74] 퍼널은 그로스 해킹에서 주로 A, 즉 5단계로 나눈다고 합니다. 여기 보시면 AARR 이라고 하는 것인데요.
+[186.74 ~ 193.26] 서비스 특성에 따라서 여기에서 뭔가 좀 더 추가가 되고 삭제가 될 수도 있는데
+[193.26 ~ 203.58] 보통 이렇게 aa-ll-ll-로 잡는다고 합니다. aa-ll-ll-에 대해서 그
+[207.84 ~ 219.42] 구체적으로 말씀드리자면은 맨 위에 있는 acquisition, 획득은 구글 검색이나 광고를 통해서 사이트에 방문을 하는 그런 단계를 말하는 것이고요.
+[219.42 ~ 236.46] 그리고 활성화는 사이트에 들어오고 나서 웹사이트의 어떤 설명이라든가 요소를 보고 거기에 대해서 가능해서 가입을 하는 그런 단계로 예를 들을 수가 있고요.
+[236.46 ~ 250.34] 이텐션은 가입을 하고 나서 저희 위키백가를 설명을 드리자면은 가입을 하고 나서 활발하게 편집 활동을 하고 토론을 하는 그런 활동을 비유할 수 있겠고요.
+[250.34 ~ 276.30] WeVenue는 저희는 B형이기 때문에 매출하고는 관련이 없는데, 위키백과에서 비유를 들자면 결국에는 저희 목표가 사용자수 위치이기 때문에 사용자수 아니면 편집수를 늘리는 것에 해당될 수 있겠고요.
+[276.30 ~ 286.92] 이거는 말 그대로 다른 사용자한테 추천을 하거나 알려주는 그런 단계인 건데
+[286.92 ~ 295.40] 여기에서 말하는 추천이라는 거는 말 그대로 추천, 너 이거 다 한번 써봐라 이렇게 추천을 해주는 것 뿐만이 아니라
+[295.40 ~ 301.76] 단순히 링크를 가는 거, 여기에서 싸움이 낫다 아니면
+[301.76 ~ 318.76] 예전에 명박상성 관련해서 뉴스에 많이 떴잖아요. 그런 것도 사실 위키백가에 대해서 알려주는 그런 거이기 때문에 이것도 추천에 해당이 된다고 볼 수가 있겠습니다.
+[322.76 ~ 349.46] 그래서 제가 이러한 기준으로 잡아봤을 때, acquisition은 늘리기 위한 방법을 제가 뭐가 있을지 생각을 해봤는데, 구글 광택 같은 경우에 보면은 저희가 문서를 쓰면은, 그래도 구글 최신 상단에 올려주잖아요.
+[349.46 ~ 364.88] 사실 이런 상단에 올려주는 거는 자사 홈페이지 같은 것들을 요소를 잘 조작을 해서 올릴 수가 있는 건데
+[364.88 ~ 372.96] 그런 작업을 해주는 마케터들이 사실 많이 있습니다. 몇백만원씩 월급을 받아가고 그러는데
+[372.96 ~ 384.60] 저희는 이런 작업이 구글 최신 상단에 올리기 위해서 머리를 쓸 필요가 없잖아요.
+[384.60 ~ 396.60] 머리를 단순히 문서만 올리면 유입수가 그대로 올라가는 구조이기 때문에
+[396.60 ~ 403.60] 제가 생각한 사용자수 유치 방법은 사이버레카를 하는 것입니다.
+[405.34 ~ 405.82] 레카.
+[407.74 ~ 415.98] 펜포나 아니면 각종 트렌드를 주도하는 웹사이트에 올라오는 이슈들을 보고
+[415.98 ~ 423.20] 그것들에 관해서 주구장치 문서를 쓰고 채워나가면
+[423.20 ~ 432.14] 제가 생각했을 때 여기에서 이미 반은 먹고 들어간다 이렇게 생각이 들고요.
+[434.78 ~ 441.56] 그로스 해킹에 있어서 주로 사용하는 도구로는 대표적으로 구글 애널리틱스라는 것이 있습니다.
+[443.70 ~ 459.76] 이거는 여기 대시보드에 보시면 아시다시피 사용자 수, 유치, 가입자 수, 그리고 사용자 여정이 어떻게 흘러가고, 지표가 어떻게 되고 그런 거를 분석을 해주는 도구인건데,
+[462.94 ~ 481.86] 사실 위키백과 정도면 구글 애널리틱스가 아니더라도 뭔가 좀 다른 도구를 쓸 수 있지 않을까 저는 그렇게 생각하는데 이거 사용자 지표 분석 관련해서 혹시 아시는 분?
+[487.44 ~ 504.44] 단순히 통계를 내는 것 뿐만이 아니라 사용자 포너로, 웹사이트에 유입이 되고 나서 가입하고 편집을 하고 이러한 사용자 여정 전체를 살펴볼 수 있는 그런...
+[508.44 ~ 516.44] 그래서 그로스 해킹을 설명을 드리면서 이런 도구가 있다는 것을 설명을 드리고 싶었고요.
+[516.44 ~ 538.94] 가장 중요한 것을 말씀을 드리자면 웹사이트 신규 유저를 유출을 하는 데 있어서 가장 중요한 것은 신규 기능을 만드는 것도 좋지만 가장 중요한 것은 고객의 목소리를 듣는 거라고 합니다.
+[538.94 ~ 551.34] 고객의 니즈에 맞춰주지 않으면 아무리 좋고, 기술적으로 아무리 뛰어나도, 쓰지 않으면 소용이 없으니까요.
+[551.34 ~ 562.18] 이것과 관련해서 저희는 사실 사용자 수 위치를 위해서 뭐가 필요한지 이미 정답을 알고 있습니다.
+[562.18 ~ 580.40] 위키백과 20주년 기념식에 있었던 설문조사를 보면 사용자 위치와 관련해서 여러가지 질문을 했었는데 편집할 수 있다는 것을 모른다.
+[580.40 ~ 598.44] 그러면 요거에 대응을 하자면 뭔가 좀 그 사용자가 처음에 유입이 되었을 때 위키백과는 사실 누구나 편집을 할 수 있는 그런 웹사이트다 라는 팝업을 띄워줄 수도 있는 거고요.
+[598.44 ~ 610.52] 편집할 지식이 부족하다. 그렇다면 이 사람들한테 뭐 그래도 영어판에서 그냥 한번 번역이라도 해달라. 이렇게도 얘기를 할 수가 있는 거고요.
+[610.52 ~ 626.44] 어... 이거는 사실 실제 산업에 들어가면 어느 정도 비용이 드는지 설문조사인건데 돈이 들었을까요?
+[626.44 ~ 642.98] 저는 이거를 되게 잘 활용했으면 좋겠어요. 이거는 사용자 수 위치에 있어서 정말 참고될 만한 자료가 있어요.
+[645.92 ~ 661.00] 그로스 해킹에 관해서 추천드리고 싶은 자료는 그로스 해킹에 관한 책은 사실 시중에 3, 4번 정도가 있습니다. 그런데 한국어 위키백과의 그로스 해킹

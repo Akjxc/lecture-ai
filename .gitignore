@@ -7,12 +7,16 @@ __pycache__/
 /audio/
 /transcripts/*
 !/transcripts/.gitkeep
-!/transcripts/ko-fleurs-test.txt
-!/transcripts/ko-librivox-sample.txt
+!/transcripts/ko-wikiconference-2023-lecture-only_whisper-pytorch-cpu.txt
+!/transcripts/ko-wikiconference-2023-lecture-only_whisper-onnx-igpu.txt
+!/transcripts/ko-wikiconference-2023-lecture-only_whisper-onnx-igpu-kv-cache.txt
+!/transcripts/ko-wikiconference-2023-lecture-only_whisper-large-v3-turbo-flm-npu.txt
 /summaries/*
 !/summaries/.gitkeep
-!/summaries/ko-fleurs-test_summary.txt
-!/summaries/ko-librivox-sample_summary.txt
+!/summaries/ko-wikiconference-2023-lecture-only_summary.txt
+!/summaries/ko-wikiconference-2023-lecture-only_summary_cpu.txt
+!/summaries/ko-wikiconference-2023-lecture-only_whisper-onnx-igpu-kv-cache_summary_igpu.txt
+!/summaries/ko-wikiconference-2023-lecture-only_summary_qwen3.5-9b_npu.txt
 /models/
 
 *.wav
@@ -20,5 +24,4 @@ __pycache__/
 *.mp3
 *.flac
 *.ogg
-!/samples/ko-fleurs-test.wav
-!/samples/ko-librivox-sample.mp3
+!/samples/ko-wikiconference-2023-lecture-only.flac

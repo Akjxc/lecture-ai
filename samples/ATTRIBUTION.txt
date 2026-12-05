@@ -1,4 +1,4 @@
-한국어 장시간 테스트 음원 ko-librivox-sample.mp3
+이전 LibriVox 테스트 결과의 음원 출처
 
 현진건의 소설 《술 권하는 사회》(1921)를 Jessie Yun이 LibriVox에서 낭독한 두 파트를 사용했습니다.
 https://librivox.org/short-stories-by-jin-geon-hyun/
@@ -12,7 +12,7 @@ https://archive.org/download/short_stories_hyun_1411_librivox/short_stories_02_h
 https://archive.org/download/short_stories_hyun_1411_librivox/short_stories_03_hyun_128kb.mp3
 
 
-한국어 테스트 음원 ko-fleurs-test.wav
+이전 FLEURS 테스트 결과의 음원 출처
 
 출처는 Google의 FLEURS(Few-shot Learning Evaluation of Universal Representations of Speech)입니다.
 Alexis Conneau, Min Ma, Simran Khanuja, Yu Zhang, Vera Axelrod, Siddharth Dalmia, Jason Riesa, Clara Rivera, Ankur Bapna (2022).
@@ -29,3 +29,12 @@ https://creativecommons.org/licenses/by/4.0/
 
 기준 문장
 이제 과학적 데이터가 거대한 규모의 이 탄소 경제는 지난 이백만 년 동안 인류의 진화를 도왔던 안정적인 상태에서 생물권을 몰아냈음을 보여줍니다.
+
+
+한국어 발표 테스트 음원 ko-wikiconference-2023-lecture-only.flac
+
+위키컨퍼런스 서울 2023의 발표 《한국어 위키백과를 위한 그로스 해킹 성장 전략》을 이강철(WMKR)이 녹화했습니다.
+https://commons.wikimedia.org/w/index.php?oldid=819230226
+
+원본 영상에서 1분 59초부터 13분까지의 음성을 추출해 11분 1초 길이의 FLAC으로 저장했습니다. 이 파일에는 Creative Commons Attribution-ShareAlike 4.0 International(CC BY-SA 4.0)이 적용됩니다.
+https://creativecommons.org/licenses/by-sa/4.0/
