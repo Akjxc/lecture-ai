@@ -1,36 +1,3 @@
-이전 LibriVox 테스트 결과의 음원 출처
-
-현진건의 소설 《술 권하는 사회》(1921)를 Jessie Yun이 LibriVox에서 낭독한 두 파트를 사용했습니다.
-https://librivox.org/short-stories-by-jin-geon-hyun/
-
-한국저작권위원회는 한국어 원문을 보호기간이 만료된 저작물로 분류합니다. LibriVox는 낭독을 미국에서 공개 도메인으로 배포합니다.
-https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?menuNo=200150&wrtSn=9002096
-https://librivox.org/pages/public-domain/
-
-낭독 순서를 유지해 두 파일을 연결하고 16 kHz 모노 MP3(48 kbps)로 변환했습니다. 재생 시간은 27분 9초입니다.
-https://archive.org/download/short_stories_hyun_1411_librivox/short_stories_02_hyun_128kb.mp3
-https://archive.org/download/short_stories_hyun_1411_librivox/short_stories_03_hyun_128kb.mp3
-
-
-이전 FLEURS 테스트 결과의 음원 출처
-
-출처는 Google의 FLEURS(Few-shot Learning Evaluation of Universal Representations of Speech)입니다.
-Alexis Conneau, Min Ma, Simran Khanuja, Yu Zhang, Vera Axelrod, Siddharth Dalmia, Jason Riesa, Clara Rivera, Ankur Bapna (2022).
-https://huggingface.co/datasets/google/fleurs
-https://arxiv.org/abs/2205.12446
-
-원본은 한국어(ko_kr) validation 분할의 0번 행, 샘플 ID 1616, 파일명 10030969252796176788.wav입니다.
-https://huggingface.co/datasets/google/fleurs/viewer/ko_kr/validation?row=0
-
-음원과 기준 문장에는 Creative Commons Attribution 4.0 International(CC BY 4.0)이 적용됩니다.
-https://creativecommons.org/licenses/by/4.0/
-
-원본의 32비트 부동소수점 WAV를 16비트 PCM WAV로 변환하고 파일명을 바꿨습니다. 길이와 샘플링 레이트는 각각 10.56초와 16 kHz입니다.
-
-기준 문장
-이제 과학적 데이터가 거대한 규모의 이 탄소 경제는 지난 이백만 년 동안 인류의 진화를 도왔던 안정적인 상태에서 생물권을 몰아냈음을 보여줍니다.
-
-
 한국어 발표 테스트 음원 ko-wikiconference-2023-lecture-only.flac
 
 위키컨퍼런스 서울 2023의 발표 《한국어 위키백과를 위한 그로스 해킹 성장 전략》을 이강철(WMKR)이 녹화했습니다.
