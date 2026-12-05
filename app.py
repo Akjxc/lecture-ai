@@ -53,6 +53,11 @@ def main():
         stem += "_whisper-onnx-igpu-kv-cache"
     elif transcription_device == "npu":
         stem += "_whisper-large-v3-turbo-flm-npu"
+
+    transcript_path = transcript_dir / f"{stem}.txt"
+    if is_sample and transcription_device in (None, "cpu"):
+        transcript_path = transcript_dir / f"{stem}_whisper-pytorch-cpu-run.txt"
+
     if summary_device == "npu":
         model_name = npu_runtime.QWEN_MODEL.replace(":", "-")
         source_suffix = ""
@@ -77,21 +82,17 @@ def main():
             audio_path, device=transcription_device
         )
 
-    saved_transcript = ""
-    if not is_sample or transcription_device in ("igpu", "npu"):
-        transcript_path = transcript_dir / f"{stem}.txt"
-        transcript_dir.mkdir(parents=True, exist_ok=True)
-        precision = 2 if transcription_device == "npu" else 1
-        with transcript_path.open("w", encoding="utf-8") as f:
-            for segment in result["segments"]:
-                start = segment["start"]
-                end = segment["end"]
-                text = segment["text"].strip()
-                f.write(f"[{start:.{precision}f} ~ {end:.{precision}f}] {text}\n")
-        saved_transcript = f" · {transcript_path}"
+    transcript_dir.mkdir(parents=True, exist_ok=True)
+    precision = 2 if transcription_device == "npu" else 1
+    with transcript_path.open("w", encoding="utf-8") as f:
+        for segment in result["segments"]:
+            start = segment["start"]
+            end = segment["end"]
+            text = segment["text"].strip()
+            f.write(f"[{start:.{precision}f} ~ {end:.{precision}f}] {text}\n")
 
     transcription_finished = time.monotonic()
-    print(f"전사 완료!{saved_transcript}", flush=True)
+    print(f"전사 완료! · {transcript_path}", flush=True)
 
     prompt = f"""
 다음 강의 전사본을 핵심 내용 중심으로 구체적으로 요약해줘.

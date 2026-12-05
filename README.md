@@ -105,7 +105,7 @@ $env:FLM_MODEL_PATH = Join-Path $lemonade "flm"
 
 완료 후 터미널에 전사·요약·전체 시간이 표시됩니다. 앱의 전체 시간에는 전사 시작부터 요약 파일 저장까지 걸린 모델 로드, 서버 실행, 추론, 파일 저장이 포함됩니다.
 
-공개 샘플의 CPU 실행은 요약본을 저장하고, iGPU·NPU 실행은 전사본과 요약본을 저장합니다. [CPU 요약본](summaries/ko-wikiconference-2023-lecture-only_summary_cpu.txt) · [iGPU 요약본](summaries/ko-wikiconference-2023-lecture-only_whisper-onnx-igpu-kv-cache_summary_igpu.txt) · [NPU 요약본](summaries/ko-wikiconference-2023-lecture-only_summary_qwen3.5-9b_npu.txt)
+공개 샘플의 전사본은 `transcripts/`에, 요약본은 `summaries/`에 저장됩니다. CPU로 새로 실행하면 전사 파일명 끝에 `-run`을 붙여 성능표에 연결된 전사본과 구분합니다. [CPU 요약본](summaries/ko-wikiconference-2023-lecture-only_summary_cpu.txt) · [iGPU 요약본](summaries/ko-wikiconference-2023-lecture-only_whisper-onnx-igpu-kv-cache_summary_igpu.txt) · [NPU 요약본](summaries/ko-wikiconference-2023-lecture-only_summary_qwen3.5-9b_npu.txt)
 
 <details>
 <summary>전사와 요약 장치를 따로 선택하기</summary>
